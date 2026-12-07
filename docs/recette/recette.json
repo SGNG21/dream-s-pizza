@@ -1,0 +1,923 @@
+{
+  "date": "2026-12-07T10:37:11.818Z",
+  "pages": [
+    {
+      "width": 1920,
+      "path": "/",
+      "loadMs": 1602,
+      "overflowX": 0,
+      "domContentLoaded": 70,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /assets/ingredients/ing-basil.webp",
+        "404 /assets/ingredients/ing-tomato.webp",
+        "404 /assets/ingredients/ing-pepperoni.webp",
+        "404 /assets/ingredients/ing-mozza.webp",
+        "404 /assets/ingredients/ing-mushroom.webp",
+        "404 /assets/ingredients/ing-olive.webp",
+        "404 /assets/ingredients/ing-chili.webp",
+        "404 /assets/ingredients/ing-onion.webp"
+      ]
+    },
+    {
+      "width": 1920,
+      "path": "/carte",
+      "loadMs": 925,
+      "overflowX": 0,
+      "domContentLoaded": 206,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-dreams.webp&w=640&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-bbq.webp&w=640&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-burger.webp&w=640&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-tikka.webp&w=640&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-truffe.webp&w=640&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-chevre-miel.webp&w=640&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-4fromages.webp&w=640&q=75"
+      ]
+    },
+    {
+      "width": 1920,
+      "path": "/carte/pizzas",
+      "loadMs": 689,
+      "overflowX": 0,
+      "domContentLoaded": 56,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-orientale.webp&w=640&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-vege.webp&w=640&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-dreams.webp&w=640&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-bbq.webp&w=640&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-burger.webp&w=640&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-tikka.webp&w=640&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-truffe.webp&w=640&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-chevre-miel.webp&w=640&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-4fromages.webp&w=640&q=75"
+      ]
+    },
+    {
+      "width": 1920,
+      "path": "/carte/menus",
+      "loadMs": 682,
+      "overflowX": 0,
+      "domContentLoaded": 52,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-bbq.webp&w=640&q=75"
+      ]
+    },
+    {
+      "width": 1920,
+      "path": "/offres",
+      "loadMs": 716,
+      "overflowX": 0,
+      "domContentLoaded": 32,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 1920,
+      "path": "/restaurants",
+      "loadMs": 633,
+      "overflowX": 0,
+      "domContentLoaded": 24,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 1920,
+      "path": "/restaurants/joigny",
+      "loadMs": 679,
+      "overflowX": 0,
+      "domContentLoaded": 42,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-dreams.webp&w=640&q=75"
+      ]
+    },
+    {
+      "width": 1920,
+      "path": "/restaurants/guignes",
+      "loadMs": 653,
+      "overflowX": 0,
+      "domContentLoaded": 32,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-dreams.webp&w=640&q=75"
+      ]
+    },
+    {
+      "width": 1920,
+      "path": "/commander",
+      "loadMs": 682,
+      "overflowX": 0,
+      "domContentLoaded": 40,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 1920,
+      "path": "/livraison",
+      "loadMs": 617,
+      "overflowX": 0,
+      "domContentLoaded": 28,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 1920,
+      "path": "/a-emporter",
+      "loadMs": 661,
+      "overflowX": 0,
+      "domContentLoaded": 31,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 1920,
+      "path": "/la-marque",
+      "loadMs": 645,
+      "overflowX": 0,
+      "domContentLoaded": 54,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 1920,
+      "path": "/contact",
+      "loadMs": 592,
+      "overflowX": 0,
+      "domContentLoaded": 32,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 1920,
+      "path": "/faq",
+      "loadMs": 589,
+      "overflowX": 0,
+      "domContentLoaded": 26,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 1440,
+      "path": "/",
+      "loadMs": 1468,
+      "overflowX": 0,
+      "domContentLoaded": 34,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /assets/ingredients/ing-basil.webp",
+        "404 /assets/ingredients/ing-tomato.webp",
+        "404 /assets/ingredients/ing-pepperoni.webp",
+        "404 /assets/ingredients/ing-mozza.webp",
+        "404 /assets/ingredients/ing-mushroom.webp",
+        "404 /assets/ingredients/ing-olive.webp",
+        "404 /assets/ingredients/ing-chili.webp",
+        "404 /assets/ingredients/ing-onion.webp"
+      ]
+    },
+    {
+      "width": 1440,
+      "path": "/carte",
+      "loadMs": 922,
+      "overflowX": 0,
+      "domContentLoaded": 223,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-dreams.webp&w=384&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-bbq.webp&w=384&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-burger.webp&w=384&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-tikka.webp&w=384&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-truffe.webp&w=384&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-chevre-miel.webp&w=384&q=75"
+      ]
+    },
+    {
+      "width": 1440,
+      "path": "/carte/pizzas",
+      "loadMs": 719,
+      "overflowX": 0,
+      "domContentLoaded": 40,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-4fromages.webp&w=384&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-orientale.webp&w=384&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-vege.webp&w=384&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-dreams.webp&w=384&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-bbq.webp&w=384&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-burger.webp&w=384&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-tikka.webp&w=384&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-truffe.webp&w=384&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-chevre-miel.webp&w=384&q=75"
+      ]
+    },
+    {
+      "width": 1440,
+      "path": "/carte/menus",
+      "loadMs": 662,
+      "overflowX": 0,
+      "domContentLoaded": 39,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-bbq.webp&w=384&q=75"
+      ]
+    },
+    {
+      "width": 1440,
+      "path": "/offres",
+      "loadMs": 637,
+      "overflowX": 0,
+      "domContentLoaded": 44,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 1440,
+      "path": "/restaurants",
+      "loadMs": 657,
+      "overflowX": 0,
+      "domContentLoaded": 37,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 1440,
+      "path": "/restaurants/joigny",
+      "loadMs": 636,
+      "overflowX": 0,
+      "domContentLoaded": 46,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-dreams.webp&w=384&q=75"
+      ]
+    },
+    {
+      "width": 1440,
+      "path": "/restaurants/guignes",
+      "loadMs": 627,
+      "overflowX": 0,
+      "domContentLoaded": 38,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-dreams.webp&w=384&q=75"
+      ]
+    },
+    {
+      "width": 1440,
+      "path": "/commander",
+      "loadMs": 598,
+      "overflowX": 0,
+      "domContentLoaded": 24,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 1440,
+      "path": "/livraison",
+      "loadMs": 627,
+      "overflowX": 0,
+      "domContentLoaded": 41,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 1440,
+      "path": "/a-emporter",
+      "loadMs": 623,
+      "overflowX": 0,
+      "domContentLoaded": 26,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 1440,
+      "path": "/la-marque",
+      "loadMs": 630,
+      "overflowX": 0,
+      "domContentLoaded": 42,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 1440,
+      "path": "/contact",
+      "loadMs": 615,
+      "overflowX": 0,
+      "domContentLoaded": 28,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 1440,
+      "path": "/faq",
+      "loadMs": 639,
+      "overflowX": 0,
+      "domContentLoaded": 40,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 768,
+      "path": "/",
+      "loadMs": 1394,
+      "overflowX": 0,
+      "domContentLoaded": 63,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /assets/ingredients/ing-basil.webp",
+        "404 /assets/ingredients/ing-tomato.webp",
+        "404 /assets/ingredients/ing-pepperoni.webp",
+        "404 /assets/ingredients/ing-mozza.webp",
+        "404 /assets/ingredients/ing-mushroom.webp",
+        "404 /assets/ingredients/ing-olive.webp",
+        "404 /assets/ingredients/ing-chili.webp",
+        "404 /assets/ingredients/ing-onion.webp"
+      ]
+    },
+    {
+      "width": 768,
+      "path": "/carte",
+      "loadMs": 761,
+      "overflowX": 0,
+      "domContentLoaded": 153,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-dreams.webp&w=256&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-bbq.webp&w=256&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-burger.webp&w=256&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-tikka.webp&w=256&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-truffe.webp&w=256&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-chevre-miel.webp&w=256&q=75"
+      ]
+    },
+    {
+      "width": 768,
+      "path": "/carte/pizzas",
+      "loadMs": 662,
+      "overflowX": 0,
+      "domContentLoaded": 34,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-dreams.webp&w=256&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-bbq.webp&w=256&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-burger.webp&w=256&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-tikka.webp&w=256&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-truffe.webp&w=256&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-chevre-miel.webp&w=256&q=75"
+      ]
+    },
+    {
+      "width": 768,
+      "path": "/carte/menus",
+      "loadMs": 603,
+      "overflowX": 0,
+      "domContentLoaded": 26,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-bbq.webp&w=256&q=75"
+      ]
+    },
+    {
+      "width": 768,
+      "path": "/offres",
+      "loadMs": 602,
+      "overflowX": 0,
+      "domContentLoaded": 26,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 768,
+      "path": "/restaurants",
+      "loadMs": 608,
+      "overflowX": 0,
+      "domContentLoaded": 33,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 768,
+      "path": "/restaurants/joigny",
+      "loadMs": 620,
+      "overflowX": 0,
+      "domContentLoaded": 27,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-dreams.webp&w=256&q=75"
+      ]
+    },
+    {
+      "width": 768,
+      "path": "/restaurants/guignes",
+      "loadMs": 606,
+      "overflowX": 0,
+      "domContentLoaded": 38,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-dreams.webp&w=256&q=75"
+      ]
+    },
+    {
+      "width": 768,
+      "path": "/commander",
+      "loadMs": 578,
+      "overflowX": 0,
+      "domContentLoaded": 32,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 768,
+      "path": "/livraison",
+      "loadMs": 612,
+      "overflowX": 0,
+      "domContentLoaded": 40,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 768,
+      "path": "/a-emporter",
+      "loadMs": 589,
+      "overflowX": 0,
+      "domContentLoaded": 43,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 768,
+      "path": "/la-marque",
+      "loadMs": 616,
+      "overflowX": 0,
+      "domContentLoaded": 43,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 768,
+      "path": "/contact",
+      "loadMs": 575,
+      "overflowX": 0,
+      "domContentLoaded": 36,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 768,
+      "path": "/faq",
+      "loadMs": 584,
+      "overflowX": 0,
+      "domContentLoaded": 35,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 390,
+      "path": "/",
+      "loadMs": 1165,
+      "overflowX": 0,
+      "domContentLoaded": 63,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /assets/ingredients/ing-basil.webp",
+        "404 /assets/ingredients/ing-tomato.webp",
+        "404 /assets/ingredients/ing-pepperoni.webp",
+        "404 /assets/ingredients/ing-mozza.webp",
+        "404 /assets/ingredients/ing-mushroom.webp",
+        "404 /assets/ingredients/ing-olive.webp",
+        "404 /assets/ingredients/ing-chili.webp",
+        "404 /assets/ingredients/ing-onion.webp"
+      ]
+    },
+    {
+      "width": 390,
+      "path": "/carte",
+      "loadMs": 670,
+      "overflowX": 0,
+      "domContentLoaded": 80,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-dreams.webp&w=384&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-bbq.webp&w=384&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-burger.webp&w=384&q=75"
+      ]
+    },
+    {
+      "width": 390,
+      "path": "/carte/pizzas",
+      "loadMs": 611,
+      "overflowX": 0,
+      "domContentLoaded": 28,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-dreams.webp&w=384&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-bbq.webp&w=384&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-burger.webp&w=384&q=75"
+      ]
+    },
+    {
+      "width": 390,
+      "path": "/carte/menus",
+      "loadMs": 597,
+      "overflowX": 0,
+      "domContentLoaded": 42,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-bbq.webp&w=384&q=75"
+      ]
+    },
+    {
+      "width": 390,
+      "path": "/offres",
+      "loadMs": 586,
+      "overflowX": 0,
+      "domContentLoaded": 35,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 390,
+      "path": "/restaurants",
+      "loadMs": 622,
+      "overflowX": 0,
+      "domContentLoaded": 31,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 390,
+      "path": "/restaurants/joigny",
+      "loadMs": 616,
+      "overflowX": 0,
+      "domContentLoaded": 36,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 390,
+      "path": "/restaurants/guignes",
+      "loadMs": 633,
+      "overflowX": 0,
+      "domContentLoaded": 33,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-dreams.webp&w=384&q=75"
+      ]
+    },
+    {
+      "width": 390,
+      "path": "/commander",
+      "loadMs": 586,
+      "overflowX": 0,
+      "domContentLoaded": 27,
+      "lcp": 0,
+      "orderCtaVisible": false,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 390,
+      "path": "/livraison",
+      "loadMs": 580,
+      "overflowX": 0,
+      "domContentLoaded": 31,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 390,
+      "path": "/a-emporter",
+      "loadMs": 592,
+      "overflowX": 0,
+      "domContentLoaded": 42,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 390,
+      "path": "/la-marque",
+      "loadMs": 591,
+      "overflowX": 0,
+      "domContentLoaded": 22,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 390,
+      "path": "/contact",
+      "loadMs": 596,
+      "overflowX": 0,
+      "domContentLoaded": 31,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 390,
+      "path": "/faq",
+      "loadMs": 580,
+      "overflowX": 0,
+      "domContentLoaded": 31,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 360,
+      "path": "/",
+      "loadMs": 1206,
+      "overflowX": 0,
+      "domContentLoaded": 69,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /assets/ingredients/ing-basil.webp",
+        "404 /assets/ingredients/ing-tomato.webp",
+        "404 /assets/ingredients/ing-pepperoni.webp",
+        "404 /assets/ingredients/ing-mozza.webp",
+        "404 /assets/ingredients/ing-mushroom.webp",
+        "404 /assets/ingredients/ing-olive.webp",
+        "404 /assets/ingredients/ing-chili.webp",
+        "404 /assets/ingredients/ing-onion.webp"
+      ]
+    },
+    {
+      "width": 360,
+      "path": "/carte",
+      "loadMs": 678,
+      "overflowX": 0,
+      "domContentLoaded": 91,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-dreams.webp&w=384&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-bbq.webp&w=384&q=75"
+      ]
+    },
+    {
+      "width": 360,
+      "path": "/carte/pizzas",
+      "loadMs": 595,
+      "overflowX": 0,
+      "domContentLoaded": 26,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-dreams.webp&w=384&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-bbq.webp&w=384&q=75",
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-burger.webp&w=384&q=75"
+      ]
+    },
+    {
+      "width": 360,
+      "path": "/carte/menus",
+      "loadMs": 602,
+      "overflowX": 0,
+      "domContentLoaded": 45,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-bbq.webp&w=384&q=75"
+      ]
+    },
+    {
+      "width": 360,
+      "path": "/offres",
+      "loadMs": 603,
+      "overflowX": 0,
+      "domContentLoaded": 67,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 360,
+      "path": "/restaurants",
+      "loadMs": 599,
+      "overflowX": 0,
+      "domContentLoaded": 32,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 360,
+      "path": "/restaurants/joigny",
+      "loadMs": 590,
+      "overflowX": 0,
+      "domContentLoaded": 29,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 360,
+      "path": "/restaurants/guignes",
+      "loadMs": 578,
+      "overflowX": 0,
+      "domContentLoaded": 23,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": [
+        "404 /_next/image?url=%2Fassets%2Fproducts%2Fpizza-dreams.webp&w=384&q=75"
+      ]
+    },
+    {
+      "width": 360,
+      "path": "/commander",
+      "loadMs": 577,
+      "overflowX": 0,
+      "domContentLoaded": 33,
+      "lcp": 0,
+      "orderCtaVisible": false,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 360,
+      "path": "/livraison",
+      "loadMs": 614,
+      "overflowX": 0,
+      "domContentLoaded": 39,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 360,
+      "path": "/a-emporter",
+      "loadMs": 599,
+      "overflowX": 0,
+      "domContentLoaded": 30,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 360,
+      "path": "/la-marque",
+      "loadMs": 586,
+      "overflowX": 0,
+      "domContentLoaded": 26,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 360,
+      "path": "/contact",
+      "loadMs": 609,
+      "overflowX": 0,
+      "domContentLoaded": 50,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 360,
+      "path": "/faq",
+      "loadMs": 674,
+      "overflowX": 0,
+      "domContentLoaded": 70,
+      "lcp": 0,
+      "orderCtaVisible": true,
+      "errors": [],
+      "failed": []
+    }
+  ],
+  "flow": {
+    "ok": true,
+    "steps": [
+      "restaurant",
+      "mode",
+      "carte",
+      "personnalisation",
+      "panier-lateral",
+      "panier",
+      "validation",
+      "confirmation"
+    ]
+  }
+}

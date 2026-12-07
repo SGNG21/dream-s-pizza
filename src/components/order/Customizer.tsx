@@ -1,6 +1,6 @@
 "use client";
 /** Personnalisation d'une pizza : taille, base, pâte, ingrédients retirés, suppléments. */
-import Image from "next/image";
+import { SafeImage as Image } from "@/components/ui/SafeImage";
 import { useEffect, useMemo, useState } from "react";
 import { useOrder } from "@/lib/order-store";
 import { BASES, CRUSTS, EXTRAS, SIZES, euro, getProduct } from "@/lib/products";
@@ -139,14 +139,14 @@ export function Customizer() {
           )}
 
           <fieldset>
-            <legend className="eyebrow mb-2">Suppléments</legend>
+            <legend className="eyebrow mb-2">Ajouter, sans supplément</legend>
             <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
               {EXTRAS.map((e) => {
                 const on = extras.includes(e.id);
                 return (
                   <button key={e.id} onClick={() => toggle(extras, e.id, setExtras)} aria-pressed={on}
                     className={`flex items-center justify-between gap-2 border px-3 py-2 text-left text-xs transition-colors ${on ? "border-gold bg-gold/10" : "hairline hover:border-cream/40"}`}>
-                    <span>{e.label}</span><span className="text-muted">+{euro(e.price)}</span>
+                    <span>{e.label}</span><span className="text-muted">{e.price ? `+${euro(e.price)}` : "inclus"}</span>
                   </button>
                 );
               })}

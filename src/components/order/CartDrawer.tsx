@@ -1,5 +1,5 @@
 "use client";
-import Image from "next/image";
+import { SafeImage as Image } from "@/components/ui/SafeImage";
 import Link from "next/link";
 import { useOrder, cartTotal, cartCount } from "@/lib/order-store";
 import { getStore } from "@/lib/stores";

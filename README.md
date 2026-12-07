@@ -1,36 +1,70 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Dream's Pizza · maquette web premium
 
-## Getting Started
+Maquette interactive (non publiée) du futur site de Dream's Pizza : vitrine multipage, pizza 3D au scroll,
+parcours de commande simulé et point de branchement prêt pour le moteur de commande (Dishop ou équivalent).
 
-First, run the development server:
+> Maquette de démonstration. Les prix, recettes, horaires des restaurants non vérifiés et les avis affichés
+> sont des **données de démo**, signalées comme telles dans l'interface (badge « Démo »).
+
+## Lancer en local
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev        # http://localhost:3000
+# ou, version optimisée
+npm run build && npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Node 20+ requis. Aucune variable d'environnement n'est nécessaire.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Variable (optionnelle) | Effet |
+|---|---|
+| `NEXT_PUBLIC_ORDERING_PROVIDER` | Force un moteur de commande pour tout le site (`mock`, `dishop`, `livepepper`, `ordrafood`, `iframe`, `widget`). Par défaut : `mock` (simulation). |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Stack
 
-## Learn More
+Next.js 16 (App Router, Cache Components) · React 19 · TypeScript · Tailwind CSS 4 · Three.js + React Three Fiber + Drei ·
+GSAP + ScrollTrigger · Zustand (panier persistant). Une seule librairie d'animation (GSAP) ; le reste est en CSS.
 
-To learn more about Next.js, take a look at the following resources:
+## Pages
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Route | Rôle |
+|---|---|
+| `/` | Accueil national : hero 3D + histoire en 6 scènes au scroll, best-sellers, restaurants, avis, commande connectée |
+| `/carte`, `/carte/pizzas`, `/carte/menus` | Carte complète, filtres pizzas, menus |
+| `/offres` | Offres et fidélité |
+| `/restaurants`, `/restaurants/[ville]` | Liste + carte schématique, fiche par restaurant (horaires, zones, contact) |
+| `/commander` | Tunnel : restaurant → mode → carte → personnalisation → panier → créneau et coordonnées → validation simulée |
+| `/livraison`, `/a-emporter` | Modes de commande |
+| `/la-marque`, `/contact`, `/faq` | Marque, contact (+ mentions), questions fréquentes |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Où trouver quoi
 
-## Deploy on Vercel
+```
+src/app/                     pages
+src/components/three/        scène 3D (PizzaScene.tsx) et chorégraphie du scroll (story.ts)
+src/components/home/         séquence d'accueil (PizzaStory.tsx) et sections
+src/components/order/        panier, sélection du restaurant, personnalisation, fiche produit
+src/ordering/                OrderingProvider + adaptateurs (Dishop, OrdraFood, LivePepper, iframe, widget, API)
+src/lib/stores.ts            restaurants (+ moteur de commande par restaurant)
+src/lib/products.ts          carte de démonstration
+public/assets/               visuels optimisés (WebP), textures 3D, photos réelles
+tools/                       génération et traitement des visuels, recette Playwright
+docs/                        direction artistique, benchmark, licences, outils, connecteur, recette
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Documentation
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [Direction artistique](docs/direction-artistique.md)
+- [Benchmark créatif](docs/benchmark.md)
+- [Connecteur de commande (Dishop et autres)](docs/connecteur-commande.md)
+- [Registre des licences et sources](docs/licences.md)
+- [Outils réellement utilisés](docs/outils.md)
+- [Rapport de recette](docs/recette/rapport.md) et captures dans `docs/recette/captures/`
+
+## Recette
+
+```bash
+npm run build && npx next start -p 3100 &
+node tools/recette.mjs http://localhost:3100 docs/recette
+```

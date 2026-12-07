@@ -45,9 +45,9 @@ export function sample(p: number, mobile = false): StoryState {
   if (mobile) {
     // sur mobile la pizza reste centrée et un peu plus haute, le texte passe dessous
     out.x = 0;
-    out.y += 0.55;
-    out.scale *= 0.78;
-    out.camZ += 0.6;
+    out.y += 1.15;
+    out.scale *= 0.62;
+    out.camZ += 0.9;
   }
   return out;
 }

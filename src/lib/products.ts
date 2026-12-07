@@ -35,19 +35,20 @@ export const CRUSTS = [
   { id: "cheesy", label: "Bords fourrés fromage", delta: 2.5 },
 ] as const;
 
+/** Personnalisation sans supplément (point fort relevé dans les avis clients), sauf la burrata. */
 export const EXTRAS = [
-  { id: "mozza", label: "Mozzarella", price: 1.5 },
+  { id: "mozza", label: "Mozzarella", price: 0 },
   { id: "burrata", label: "Burrata", price: 3 },
-  { id: "chevre", label: "Chèvre", price: 1.5 },
-  { id: "jambon", label: "Jambon", price: 1.5 },
-  { id: "pepperoni", label: "Pepperoni", price: 1.5 },
-  { id: "poulet", label: "Poulet rôti", price: 2 },
-  { id: "champignons", label: "Champignons", price: 1 },
-  { id: "oignons", label: "Oignons rouges", price: 1 },
-  { id: "olives", label: "Olives noires", price: 1 },
-  { id: "piment", label: "Piment frais", price: 0.5 },
-  { id: "miel", label: "Filet de miel", price: 0.5 },
-  { id: "oeuf", label: "Œuf", price: 1 },
+  { id: "chevre", label: "Chèvre", price: 0 },
+  { id: "jambon", label: "Jambon", price: 0 },
+  { id: "pepperoni", label: "Pepperoni", price: 0 },
+  { id: "poulet", label: "Poulet rôti", price: 0 },
+  { id: "champignons", label: "Champignons", price: 0 },
+  { id: "oignons", label: "Oignons rouges", price: 0 },
+  { id: "olives", label: "Olives noires", price: 0 },
+  { id: "piment", label: "Piment frais", price: 0 },
+  { id: "miel", label: "Filet de miel", price: 0 },
+  { id: "oeuf", label: "Œuf", price: 0 },
 ];
 
 export const PRODUCTS: Product[] = [

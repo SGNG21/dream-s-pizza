@@ -4,7 +4,7 @@
  * restaurant → mode → carte → personnalisation → panier → créneau & coordonnées → validation simulée.
  * La validation passe par l'OrderingProvider : brancher un vrai moteur ne change pas cette page.
  */
-import Image from "next/image";
+import { SafeImage as Image } from "@/components/ui/SafeImage";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";

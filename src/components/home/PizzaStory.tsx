@@ -121,7 +121,7 @@ export function PizzaStory() {
       {/* Textes qui défilent par-dessus la scène */}
       <div className="relative z-10 -mt-[100dvh]">
         {/* Scène 1 = hero */}
-        <div data-scene="1" className="container-x flex min-h-dvh flex-col justify-end pb-36 pt-28 md:justify-center md:pb-0">
+        <div data-scene="1" className="container-x flex min-h-dvh flex-col justify-end bg-gradient-to-t from-night via-night/70 to-transparent pb-28 pt-[45dvh] md:justify-center md:bg-none md:pb-0 md:pt-28">
           <p className="eyebrow mb-5 flex items-center gap-2" style={{ animation: "rise .9s var(--ease-out-expo) .2s both" }}>
             <span className="h-1.5 w-1.5 rounded-full bg-ember shadow-[0_0_12px] shadow-ember" /> Fours allumés · 5 restaurants
           </p>
