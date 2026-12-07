@@ -25,3 +25,8 @@ Le rendu 3D procédural (disques, parts extrudées, fromage en tubes) est abando
 - **C. Vidéo IA pilotée au scroll.** Seul moyen d'obtenir le mouvement réel de la mozzarella qui s'étire. À appliquer uniquement à la scène 5 (part qui se détache), à partir de la photo `slice-pull`, en séquence d'images scrubée par GSAP. Bloquée : quota gratuit épuisé, options payantes soumises au client.
 
 Captures : `docs/recette/captures/photo-1440-*.png`, `photo-390-*.png`.
+
+## Mise à jour : vidéo de la part qui file (approche C, scène 5)
+
+Hugging Face PRO activé par le client (9 $/mois). Vidéo générée avec Wan 2.2 image→vidéo (Space `zerogpu-aoti/wan2-2-fp8da-aoti-faster`, Apache 2.0) à partir de la photo `hero-34` : une part triangulaire se soulève et la mozzarella file. 4 prises testées, retenue `hero-pull-2` (graine 1234). Découpée en 41 images WebP (1248 px desktop, 2,1 Mo ; 640 px mobile, 0,96 Mo), préchargées 1,2 s après l'affichage et lues au rythme du scroll dans un canvas (GSAP).
+Limite : la source est en 832×480, agrandie avec un léger renforcement de netteté. Un passage d'upscaling IA améliorerait le plein écran.
