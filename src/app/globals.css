@@ -1,0 +1,223 @@
+@import "tailwindcss";
+
+/* =========================================================
+   DREAM'S PIZZA — Design system
+   Nuit profonde (fond du flyer et de l'enseigne), orange braise et jaune du logo,
+   crème farine pour le texte. Angles nets, filets fins : pas d'effet « cartes SaaS ».
+   ========================================================= */
+@theme {
+  --color-night: #09090b;
+  --color-coal: #121215;
+  --color-ash: #1c1c21;
+  --color-line: rgb(246 235 217 / 0.1);
+  --color-cream: #f6ebd9;
+  --color-flour: #fffaf1;
+  --color-muted: #a89f92;
+  --color-ember: #ff6a13;
+  --color-gold: #ffb81c;
+  --color-tomato: #d8321f;
+  --color-basil: #3f8f3a;
+
+  --font-display: var(--font-anton), "Impact", sans-serif;
+  --font-serif: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-manrope), system-ui, sans-serif;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-quart: cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+@layer base {
+  html {
+    background: var(--color-night);
+    color: var(--color-cream);
+    -webkit-font-smoothing: antialiased;
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: var(--font-sans);
+    overflow-x: clip;
+    min-height: 100dvh;
+  }
+  ::selection {
+    background: var(--color-gold);
+    color: var(--color-night);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 3px;
+  }
+  img {
+    user-select: none;
+  }
+}
+
+@layer components {
+  .container-x {
+    width: 100%;
+    max-width: 1360px;
+    margin-inline: auto;
+    padding-inline: clamp(1.1rem, 4vw, 3rem);
+  }
+  .display {
+    font-family: var(--font-display);
+    text-transform: uppercase;
+    letter-spacing: -0.01em;
+    line-height: 0.88;
+  }
+  .serif-it {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-weight: 400;
+    text-transform: none;
+    letter-spacing: -0.02em;
+  }
+  .eyebrow {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--color-gold);
+  }
+  .hairline {
+    border-color: var(--color-line);
+  }
+
+  /* Boutons : forme « ticket » coupée, pas de pilule générique */
+  .btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    min-height: 3rem;
+    padding: 0 1.4rem;
+    font-weight: 800;
+    font-size: 0.92rem;
+    letter-spacing: 0.02em;
+    clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+    transition: transform 0.35s var(--ease-out-expo), background-color 0.25s, color 0.25s;
+    isolation: isolate;
+    white-space: nowrap;
+  }
+  .btn:active {
+    transform: scale(0.97);
+  }
+  .btn-fire {
+    background: var(--color-gold);
+    color: var(--color-night);
+  }
+  .btn-fire::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--color-ember);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.45s var(--ease-out-expo);
+  }
+  .btn-fire:hover::before {
+    transform: scaleX(1);
+  }
+  .btn-line {
+    color: var(--color-cream);
+    background: rgb(246 235 217 / 0.06);
+    box-shadow: inset 0 0 0 1px rgb(246 235 217 / 0.22);
+  }
+  .btn-line:hover {
+    background: var(--color-cream);
+    color: var(--color-night);
+  }
+  .btn-sm {
+    min-height: 2.5rem;
+    padding: 0 1rem;
+    font-size: 0.82rem;
+  }
+
+  .tag-demo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.62rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 0.2rem 0.45rem;
+    color: var(--color-gold);
+    box-shadow: inset 0 0 0 1px rgb(255 184 28 / 0.45);
+  }
+
+  .field {
+    display: grid;
+    gap: 0.35rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--color-muted);
+  }
+  .field input,
+  .field textarea,
+  .field select {
+    background: rgb(246 235 217 / 0.04);
+    border: 1px solid var(--color-line);
+    color: var(--color-cream);
+    padding: 0.8rem 0.9rem;
+    font-size: 1rem;
+    font-weight: 500;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  .field input:focus,
+  .field textarea:focus {
+    border-color: var(--color-gold);
+  }
+}
+
+/* Grain de farine discret sur tout le site */
+.grain::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 60;
+  opacity: 0.05;
+  background-image: url("/assets/textures/grain.png");
+  background-size: 180px;
+}
+
+/* Bandeau défilant */
+.marquee-track {
+  animation: marquee 38s linear infinite;
+}
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Halo de chaleur */
+.heat {
+  background: radial-gradient(closest-side, rgb(255 106 19 / 0.35), rgb(255 106 19 / 0) 70%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes pop {
+  0% { transform: scale(0.3); }
+  60% { transform: scale(1.25); }
+  100% { transform: scale(1); }
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes flow { from { left: 0; } to { left: calc(100% - 5px); } }

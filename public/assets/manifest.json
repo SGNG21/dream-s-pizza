@@ -1,0 +1,21 @@
+{
+  "pizza-margherita": {
+    "file": "pizza-margherita.webp",
+    "w": 900,
+    "h": 900
+  },
+  "pizza-reine": {
+    "file": "pizza-reine.webp",
+    "w": 900,
+    "h": 900
+  },
+  "pizza-top": {
+    "file": "pizza-top.webp",
+    "w": 900,
+    "h": 900
+  },
+  "pizza-texture": {
+    "file": "pizza-top.webp",
+    "radiusRatio": 0.4808
+  }
+}
