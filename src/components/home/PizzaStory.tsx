@@ -3,23 +3,21 @@
  * Séquence d'ouverture de l'accueil : hero + storytelling en 6 scènes piloté par GSAP ScrollTrigger.
  * La scène 3D reste fixe (sticky) pendant que les textes défilent.
  * Commander reste accessible à tout moment (header, barre mobile, bouton « Passer l'histoire »).
- * Repli : sans WebGL ou avec prefers-reduced-motion, image fixe et textes empilés.
+ * Approche B : photographies HD détourées animées en plans (voir PhotoStage).
+ * Repli : avec prefers-reduced-motion, image fixe et textes empilés.
  */
-import dynamic from "next/dynamic";
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useRef, useSyncExternalStore } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import { Icon } from "@/components/ui/Icon";
 import { useOrder } from "@/lib/order-store";
+import { PhotoStage } from "@/components/home/PhotoStage";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
-const PizzaScene = dynamic(() => import("@/components/three/PizzaScene"), { ssr: false });
-
-const INGREDIENTS = ["basil", "tomato", "pepperoni", "mozza", "mushroom", "olive", "chili", "onion"].map((n) => `/assets/ingredients/ing-${n}.webp`);
 
 const SCENES = [
   { k: "01", t: ["La pizza", "qui fait rêver."], p: "Notre signature : pâte maturée 48 heures, sauce tomate mijotée, mozzarella fondante, pepperoni croustillant. Montée à la main, devant vous." },
@@ -30,27 +28,20 @@ const SCENES = [
   { k: "06", t: ["À vous", "de jouer."], p: "Livrée chaude ou prête en 15 minutes au comptoir. Choisissez votre restaurant, on allume le four." },
 ];
 
-function canUseWebGL() {
-  try {
-    const c = document.createElement("canvas");
-    return !!(c.getContext("webgl2") || c.getContext("webgl"));
-  } catch {
-    return false;
-  }
-}
-
 export function PizzaStory() {
   const root = useRef<HTMLElement>(null);
   const progress = useRef(0);
-  const [mode, setMode] = useState<"pending" | "3d" | "static">("pending");
-  const [mobile, setMobile] = useState(false);
+  const reduced = useSyncExternalStore(
+    (cb) => {
+      const m = window.matchMedia("(prefers-reduced-motion: reduce)");
+      m.addEventListener("change", cb);
+      return () => m.removeEventListener("change", cb);
+    },
+    () => (window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "static" : "3d"),
+    () => "pending"
+  );
+  const mode = reduced as "pending" | "3d" | "static";
   const openPicker = useOrder((s) => s.openPicker);
-
-  useEffect(() => {
-    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    setMobile(window.matchMedia("(max-width: 767px)").matches);
-    setMode(!reduced && canUseWebGL() ? "3d" : "static");
-  }, []);
 
   useGSAP(
     () => {
@@ -100,11 +91,11 @@ export function PizzaStory() {
         <div aria-hidden="true" className="display pointer-events-none absolute -bottom-[0.12em] left-1/2 -translate-x-1/2 select-none whitespace-nowrap text-[30vw] leading-none text-cream/[0.035]">
           DREAM&rsquo;S
         </div>
-        {mode === "3d" && <PizzaScene progress={progress} mobile={mobile} ingredients={INGREDIENTS} />}
+        {mode === "3d" && <PhotoStage trigger={root} />}
         {mode === "static" && (
           <div className="absolute right-[-10%] top-1/2 aspect-square w-[min(95vw,760px)] -translate-y-1/2 md:right-[-4%]">
             <div className="heat absolute inset-0 scale-125" />
-            <Image src="/assets/products/pizza-top.webp" alt="" fill priority sizes="760px" className="object-contain drop-shadow-[0_40px_60px_rgba(0,0,0,.8)]" />
+            <Image src="/assets/story/top-pepperoni.webp" alt="" fill priority sizes="760px" className="object-contain drop-shadow-[0_40px_60px_rgba(0,0,0,.8)]" />
           </div>
         )}
         {/* indicateur de progression des scènes */}

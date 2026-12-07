@@ -219,5 +219,7 @@
   from { opacity: 0; transform: translateY(24px); }
   to { opacity: 1; transform: none; }
 }
+@keyframes float-y { 0%,100% { transform: translateY(-1.2%); } 50% { transform: translateY(1.2%); } }
+.float-y { animation: float-y 6s ease-in-out infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 @keyframes flow { from { left: 0; } to { left: calc(100% - 5px); } }
