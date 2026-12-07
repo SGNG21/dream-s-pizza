@@ -111,9 +111,9 @@ export function PhotoStage({ trigger }: { trigger: React.RefObject<HTMLElement |
           .fromTo("[data-heat]", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 2.8)
           .to("[data-heat]", { opacity: 0, duration: 0.5 }, 3.8)
           // 4 → 5 : la part qui se détache (prise de vue dédiée, en plein cadre)
-          .to("[data-pz]", { opacity: 0, scale: sc * 1.15, duration: 0.6 }, 3.75)
-          .fromTo("[data-pull]", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "none" }, 3.8)
-          .fromTo(proxy, { f: 0 }, { f: PULL_FRAMES - 1, duration: 1.05, ease: "none", onUpdate: () => draw(Math.round(proxy.f)) }, 3.8)
+          .to("[data-pz]", { opacity: 0, scale: sc * 0.85, duration: 0.3 }, 3.6)
+          .fromTo("[data-pull]", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "none" }, 3.85)
+          .fromTo(proxy, { f: 0 }, { f: PULL_FRAMES - 1, duration: 1.0, ease: "none", onUpdate: () => draw(Math.round(proxy.f)) }, 3.9)
           .to("[data-pull]", { opacity: 0, duration: 0.4 }, 4.9)
           // 5 → 6 : pizza héroïne en trois-quarts, prête à commander
           .fromTo("[data-hero34]", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.6 }, 5.0);

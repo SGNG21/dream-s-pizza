@@ -1,4 +1,4 @@
-# Rapport de recette (7 décembre 2026)
+# Rapport de recette (7 décembre 2026, mis à jour après la refonte photographique)
 
 Outil : Playwright 1.65 (Chrome, rendu WebGL logiciel SwiftShader), script `tools/recette.mjs`, build de production (`next build && next start`).
 Périmètre : 14 pages × 5 largeurs (1920, 1440, 768, 390, 360) = 70 passages, plus le tunnel de commande complet à 390 px.
@@ -32,6 +32,8 @@ OK, de bout en bout : choix du restaurant → livraison/retrait → carte → pe
 
 ## Points ouverts
 
-- **Visuels non encore générés** (seules erreurs réseau restantes, toutes des 404 d'images) : ingrédients flottants (basilic, tomate, pepperoni, mozzarella, champignon, olive, piment, oignon) et photos produits (Dream's, BBQ, Burger, Tikka, 4 fromages, Orientale, Végé, Chèvre-miel, Truffe, desserts, boissons). Le site les remplace proprement en attendant ; génération bloquée par l'accès AI Gateway.
-- LCP non mesurable de façon fiable en rendu logiciel headless (WebGL SwiftShader) : à mesurer sur la preview Vercel avec un vrai GPU (Lighthouse mobile).
+- Toutes les images sont désormais présentes : 0 requête en échec sur les 70 passages, 0 erreur console, aucun débordement horizontal.
+- Histoire de l'accueil refaite en approche B + C (voir `docs/comparatif-rendu-pizza.md`). Captures `photo-1440-*`, `photo-390-*`.
+- Vidéo de la part qui file en 832×480 d'origine, agrandie : un upscaling IA améliorerait le plein écran.
+- LCP non mesurable de façon fiable en rendu logiciel headless : à mesurer sur la preview Vercel (Lighthouse mobile).
 - Restaurants de Bray-sur-Seine, Guignes et Dammarie-les-Lys : adresses à confirmer, marqués « démo ».
