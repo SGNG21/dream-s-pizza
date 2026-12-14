@@ -50,7 +50,7 @@ export function Footer() {
       </div>
 
       <div className="container-x mt-6 flex flex-col gap-3 border-t hairline pt-6 text-xs text-muted md:flex-row md:justify-between">
-        <span>© 2026 Dream&rsquo;s Pizza · Maquette de démonstration, non contractuelle.</span>
+        <span>© 2026 Dream&rsquo;s Pizza · Maquette de démonstration, non contractuelle. Site réalisé par Polivia.</span>
         <span className="flex gap-5">
           <Link href="/contact#mentions" className="hover:text-cream">Mentions légales</Link>
           <Link href="/faq#allergenes" className="hover:text-cream">Allergènes</Link>

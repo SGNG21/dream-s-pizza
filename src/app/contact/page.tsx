@@ -27,6 +27,8 @@ export default function ContactPage() {
       <section id="mentions" className="container-x scroll-mt-28 border-t hairline py-14 text-sm text-muted">
         <h2 className="eyebrow mb-3">Mentions légales</h2>
         <p>Éditeur, hébergeur, SIRET et directeur de publication à compléter par Dream&rsquo;s Pizza. Ce site est une maquette de démonstration non publiée.</p>
+        <p className="mt-3">Hébergement : Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis.</p>
+        <p className="mt-3">Conception et réalisation : POLIVIA (Geoffrey Nozza EI), SIREN 883 243 115, 173 rue de Courcelles, 75017 Paris — contact@polivia.fr — polivia.fr</p>
         <h2 id="donnees" className="eyebrow mb-3 mt-8 scroll-mt-28">Données personnelles</h2>
         <p>Aucune donnée n&rsquo;est collectée ni transmise par cette maquette. En production, les données de commande sont traitées par le moteur de commande retenu, selon sa politique de confidentialité.</p>
       </section>
